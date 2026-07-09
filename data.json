@@ -1,0 +1,151 @@
+{
+  "products": [
+    {
+      "id": 1,
+      "name": "RK-07SCDG",
+      "brand": "DANTEX",
+      "series": "07",
+      "price": 27600,
+      "oldPrice": null,
+      "inStock": true,
+      "hit": true,
+      "img": "https://avatars.mds.yandex.net/get-sprav-products/2413620/2a0000019beb88eed620bcdbc1ec35d4f920/XXL",
+      "desc": [
+        "❄️ Охлаждение/обогрев до -7°C",
+        "💧 Осушение",
+        "🌡️ Функция iFeel (датчик в пульте)",
+        "🌀 7 скоростей вентилятора"
+      ]
+    },
+    {
+      "id": 2,
+      "name": "TAC-TP07ONF/R",
+      "brand": "TCL",
+      "series": "07",
+      "price": 20800,
+      "oldPrice": null,
+      "inStock": true,
+      "hit": false,
+      "img": "https://avatars.mds.yandex.net/get-sprav-products/2790747/2a0000019bfab68bd5a64c251172fe22963a/XXL",
+      "desc": [
+        "📶 Wi-Fi опция",
+        "🌡️ Функция iFeel",
+        "🎮 4D управление с пульта",
+        "🧹 Самоочистка внутреннего блока",
+        "🔍 Самодиагностика"
+      ]
+    },
+    {
+      "id": 3,
+      "name": "VSL-07H",
+      "brand": "VITELLI",
+      "series": "07",
+      "price": 17200,
+      "oldPrice": null,
+      "inStock": true,
+      "hit": false,
+      "img": "https://avatars.mds.yandex.net/get-sprav-products/2790747/2a0000019bfab68bd5a64c251172fe22963a/XXL",
+      "desc": [
+        "📶 Wi-Fi опция",
+        "🌀 5 скоростей вентилятора",
+        "🌡️ Функция iFeel",
+        "🧹 Самоочистка внутреннего блока",
+        "⚡ Турборежим"
+      ]
+    },
+    {
+      "id": 4,
+      "name": "ACN-07 HE",
+      "brand": "JAX",
+      "series": "07",
+      "price": 20300,
+      "oldPrice": null,
+      "inStock": true,
+      "hit": false,
+      "img": "https://avatars.mds.yandex.net/get-sprav-products/1644120/2a0000019bfadaf07e2037aa5b4407103af1/XXL",
+      "desc": [
+        "🔍 Самодиагностика",
+        "🧹 Самоочистка внутреннего блока",
+        "🔄 Непрерывное движение заслонок",
+        "⚡ Турборежим",
+        "🌡️ Функция iFeel",
+        "🌬️ Ионизатор воздуха"
+      ]
+    },
+    {
+      "id": 5,
+      "name": "RK-09SCDG",
+      "brand": "DANTEX",
+      "series": "09",
+      "price": 32900,
+      "oldPrice": 36900,
+      "inStock": true,
+      "hit": true,
+      "img": "https://avatars.mds.yandex.net/get-sprav-products/2413620/2a0000019beb88eed620bcdbc1ec35d4f920/XXL",
+      "desc": [
+        "❄️ Охлаждение/обогрев до -10°C",
+        "💧 Осушение",
+        "🌡️ Функция iFeel",
+        "🌀 7 скоростей вентилятора"
+      ]
+    },
+    {
+      "id": 6,
+      "name": "TAC-TP09ONF/R",
+      "brand": "TCL",
+      "series": "09",
+      "price": 25900,
+      "oldPrice": null,
+      "inStock": false,
+      "hit": false,
+      "img": "https://avatars.mds.yandex.net/get-sprav-products/2790747/2a0000019bfab68bd5a64c251172fe22963a/XXL",
+      "desc": [
+        "📶 Wi-Fi опция",
+        "🌡️ Функция iFeel",
+        "🎮 4D управление",
+        "🧹 Самоочистка",
+        "🔍 Самодиагностика"
+      ]
+    },
+    {
+      "id": 7,
+      "name": "RK-12SCDG",
+      "brand": "DANTEX",
+      "series": "12",
+      "price": 38900,
+      "oldPrice": 42900,
+      "inStock": true,
+      "hit": true,
+      "img": "https://avatars.mds.yandex.net/get-sprav-products/2413620/2a0000019beb88eed620bcdbc1ec35d4f920/XXL",
+      "desc": [
+        "❄️ Охлаждение/обогрев до -12°C",
+        "💧 Осушение",
+        "🌡️ Функция iFeel",
+        "🌀 7 скоростей вентилятора"
+      ]
+    },
+    {
+      "id": 8,
+      "name": "VSL-12H",
+      "brand": "VITELLI",
+      "series": "12",
+      "price": 22900,
+      "oldPrice": null,
+      "inStock": true,
+      "hit": false,
+      "img": "https://avatars.mds.yandex.net/get-sprav-products/2790747/2a0000019bfab68bd5a64c251172fe22963a/XXL",
+      "desc": [
+        "📶 Wi-Fi опция",
+        "🌀 5 скоростей вентилятора",
+        "🌡️ Функция iFeel",
+        "🧹 Самоочистка",
+        "⚡ Турборежим"
+      ]
+    }
+  ],
+  "sale": {
+    "active": true,
+    "text": "Летняя акция! Скидка 15% на всю серию 07",
+    "date": "2026-07-31"
+  }
+}
