@@ -1,0 +1,9 @@
+<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Кондиционер — КЛИМАТ МАРКЕТ</title><link rel="stylesheet" href="styles.css"></head><body>
+<div class="top"> КЛИМАТ МАРКЕТ ·  <span>Подбор и установка кондиционеров</span></div>
+<header><a href="index.html" class="brand" style="text-decoration:none;color:inherit"> <b>КЛИМАТ МАРКЕТ</b></a><a href="index.html#catalog" style="text-decoration:none;font-weight:750">← Каталог</a><div class="search"><input id="search" placeholder="Поиск по товарам..." aria-label="Поиск" onkeydown="if(event.key==='Enter')location.href='index.html#catalog'">⌕</div><button class="cart" onclick="openCart()">🛒 <i id="count">0</i></button></header>
+<nav><a href="index.html#top">Главная</a><a href="index.html#catalog">Кондиционеры</a><a href="index.html#services">Установка</a><a href="index.html#contacts">Контакты</a></nav>
+<main class="pd-shell"><div id="productDetail" aria-live="polite"><p>Загрузка товара…</p></div></main>
+<footer class="shop-footer"><span>© 2026 КЛИМАТ МАРКЕТ · </span><div class="footer-links"><a href="requisites.html">Реквизиты продавца</a><a href="legal.html">Юридическая информация</a><a href="privacy.html">Политика обработки данных</a><a href="consent.html">Согласие на обработку данных</a></div></footer>
+<div id="modal" class="modal" onclick="if(event.target===this)closeM()"><div class="box"><button class="x" onclick="closeM()">×</button><div id="mc"></div></div></div>
+<div id="pdLightbox" class="pd-lightbox" onclick="if(event.target===this)closeLightbox()"><button onclick="closeLightbox()" aria-label="Закрыть">×</button><img id="pdZoom" alt="Фотография кондиционера"></div>
+<script src="catalog-store.js"></script><script src="settings.js"></script><script src="series-cards.js"></script><script src="checkout.js"></script><script src="product.js"></script></body></html>
